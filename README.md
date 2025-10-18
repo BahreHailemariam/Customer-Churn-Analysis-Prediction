@@ -192,3 +192,9 @@ Customer-Churn-Prediction/
 - Automate retention scoring system
 
 ---
+
+## 👤 Author
+
+**Bahre Hailemariam**\
+📍 *Data Analyst & BI Developer \| 4+ Years Experience*\
+🔗 [LinkedIn](#) \| [Portfolio](#) \| [GitHub](#)
