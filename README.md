@@ -194,7 +194,6 @@ Customer-Churn-Prediction/
 ---
 
 ## 👤 Author
-
-**Bahre Hailemariam**\
-📍 *Data Analyst & BI Developer \| 4+ Years Experience*\
-🔗 [LinkedIn](#) \| [Portfolio](#) \| [GitHub](#)
+**Bahre Hailemariam**  
+📍 _Data Analyst & BI Developer_  
+📩 [Email Adress](bahre.hail@gmail.com) <br /> 🌐[Portfolio](https://bahre-hailemariam-data-analyst.crd.co/) <br />  💼[LinkedIn](https://www.linkedin.com/in/bahre-hailemariam/) <br />  📊[GitHub](https://github.com/BahreHailemariam)
